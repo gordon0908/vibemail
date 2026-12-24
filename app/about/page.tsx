@@ -26,7 +26,7 @@ export default function About() {
           alt="Abstract sunset shapes over rolling hills"
           width={960}
           height={640}
-          priority
+          preload
         />
       </section>
 

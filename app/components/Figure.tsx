@@ -5,10 +5,10 @@ type FigureProps = {
   alt: string;
   width: number;
   height: number;
-  priority?: boolean;
+  preload?: boolean;
 };
 
-export function Figure({ src, alt, width, height, priority }: FigureProps) {
+export function Figure({ src, alt, width, height, preload }: FigureProps) {
   return (
     <Image
       className="figure"
@@ -16,7 +16,8 @@ export function Figure({ src, alt, width, height, priority }: FigureProps) {
       alt={alt}
       width={width}
       height={height}
-      priority={priority}
+      preload={preload}
+      fetchPriority={preload ? "high" : undefined}
       sizes="(min-width: 64rem) 36rem, 100vw"
     />
   );

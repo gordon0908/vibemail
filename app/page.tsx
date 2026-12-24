@@ -42,7 +42,7 @@ export default function Home() {
           alt="Illustration of an inbox window with prioritized messages"
           width={960}
           height={720}
-          priority
+          preload
         />
       </section>
 

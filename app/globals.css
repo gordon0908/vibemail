@@ -35,7 +35,6 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), system-ui, sans-serif;
-  overflow-x: hidden;
 }
 
 :focus-visible {
@@ -192,10 +191,6 @@ body {
 .card p {
   color: var(--muted);
   line-height: 1.6;
-}
-
-.card:nth-child(2) {
-  margin-top: 0;
 }
 
 @media (min-width: 40rem) {
